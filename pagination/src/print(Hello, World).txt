@@ -1,0 +1,4 @@
+print(Hello, World)
+name = "Alex"
+age = 20
+print(my name is Alex)

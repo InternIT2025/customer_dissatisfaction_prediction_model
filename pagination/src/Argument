@@ -1,0 +1,39 @@
+def greet(name="Riya"):
+  print("Hello",name)
+greet()
+greet("Riya")
+
+
+
+
+#variable length position
+def total_sum(*numbers):
+   result = 0
+   for num in numbers:
+      result += num
+   print("sum:",result)
+
+total_sum(1,2,3)
+total_sum(5,10,15,20,25,30,35,40)
+
+
+
+
+def find_max(*nums):
+   print("Max number:",max(nums))
+
+find_max(10,20,30,40,50,55,60,68,90,98,95,75,120)
+
+
+
+
+def multiply(*nums):
+   result = 1
+   for n in nums:
+      result *= n
+   print("multiplication:",result)
+multiply(2,3,4)
+multiply(5,6)
+
+
+

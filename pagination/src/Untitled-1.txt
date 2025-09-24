@@ -1,0 +1,32 @@
+class Car:
+   def start (Car):
+     print("Generic car is starting" )
+
+class Toyota(Car):
+   def start(Car):
+      print("Toyota is starting with push button")
+
+class BMW(Car):
+    def start(self):
+      print("BMW is starting with keyless entry")
+
+for car in (Toyota(),BMW()):
+    car.start()
+
+
+
+class Animal:
+    def sound(self):
+       print("This animal makes a sound ")
+
+class Cat(Animal):
+   def sound(Animal):
+    print("Cat says meow!")
+
+class Dog(Animal):
+   def sound(Animal):
+     print("Dog says woof!")
+
+Animal = [Dog(),Cat()]
+for a in Animal:
+    a.sound()
